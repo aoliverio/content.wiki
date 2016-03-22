@@ -12,7 +12,7 @@ in config/bootstrap.php
 Plugin::load('Content', ['autoload' => true, 'routes' => true]);
 ```
 
-## Define database 
+## Install database 
 
 Create database using schema from /vendor/aoliverio/content/config/schema.sql.
 
