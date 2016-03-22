@@ -12,6 +12,13 @@ in config/bootstrap.php
 Plugin::load('Content', ['autoload' => true, 'routes' => true]);
 ```
 
+create uploads dir in your app webroot
+
+```
+mkdir webroot/uploads
+chmod -R 777 webroot/uploads
+``` 
+
 ## Install database 
 
 Create database using schema from /vendor/aoliverio/content/config/schema.sql.
